@@ -22,13 +22,13 @@
         android:layout_height="wrap_content"
         android:text="Генератор образа"
         android:fontFamily="@font/nunito_bold"
-        android:textSize="26sp"
+        android:textSize="24sp"
         android:textStyle="bold"
         android:textColor="#1D1B20"
         app:layout_constraintTop_toTopOf="@id/btnBack"
         app:layout_constraintBottom_toBottomOf="@id/btnBack"
         app:layout_constraintStart_toEndOf="@id/btnBack"
-        android:layout_marginStart="8dp"/>
+        android:layout_marginStart="4dp"/>
 
     <TextView
         android:id="@+id/tvReset"
