@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">project</string>
+    <string name="login_title">Виртуальный гардероб</string>
+    <string name="hint_login">Логин</string>
+    <string name="hint_password">Пароль</string>
+    <string name="btn_login">Войти</string>
+</resources>

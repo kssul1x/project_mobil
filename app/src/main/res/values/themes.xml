@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Project" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Цвет статус-бара -->
+        <item name="android:statusBarColor">#6750A4</item>
+        <!-- Чтобы иконки в статус-баре (время, батарея) были белыми на темном фоне -->
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.Project" parent="Base.Theme.Project" />
+</resources>
